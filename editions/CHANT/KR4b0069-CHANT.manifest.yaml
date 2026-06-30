@@ -1,0 +1,154 @@
+canonical_identifier: bkk:krp/KR4b0069/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR4b0069/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 徐陵集十卷
+  identifiers:
+    krp: KR4b0069
+  tags:
+    kr-categories: KR4b
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0069.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR4b0069_001-CHANT.yaml, hash: 'sha256:e26a090751f6a690d34bc1c840cf9ea5a909928fce3d6a98b578923699f668e5'}
+  - {seq: 2, filename: KR4b0069_002-CHANT.yaml, hash: 'sha256:39862bf67df4af67abff5e76b88ff29339d9d09cef25732ff94419a46bdb5430'}
+  - {seq: 3, filename: KR4b0069_003-CHANT.yaml, hash: 'sha256:276ebc622b1c1f1c73cdfed6aa8442dab8ebe8f29937d42e1dec5579dd925acd'}
+  - {seq: 4, filename: KR4b0069_004-CHANT.yaml, hash: 'sha256:fa91299d8999c480b690bde4cebe0d6e7633b9cc965b8a1ff90f9333a6fd3caf'}
+  - {seq: 5, filename: KR4b0069_005-CHANT.yaml, hash: 'sha256:78b54ae5ba2a4b2920d94674387379cf109775da13c7b023266a545ccbf1c696'}
+  - {seq: 6, filename: KR4b0069_006-CHANT.yaml, hash: 'sha256:ffe1f96fe719ed75c404e9fef111bb3c613010a4dc26efa7d572e9da8e3f4874'}
+  - {seq: 7, filename: KR4b0069_007-CHANT.yaml, hash: 'sha256:9b5af0c38e0997ead810ca11fa1109604e4cfe00827bb1f6d2e4273072ed07c5'}
+  - {seq: 8, filename: KR4b0069_008-CHANT.yaml, hash: 'sha256:dd2e69449275273c2dc6fc2bef72cc32ae133b2578e0e17a392a779b6c5aa5c7'}
+  - {seq: 9, filename: KR4b0069_009-CHANT.yaml, hash: 'sha256:3baa67dfeefdbd8cc7a1549e2af59566437262ccf7f0d085d8b45893ef38eca7'}
+  - {seq: 10, filename: KR4b0069_010-CHANT.yaml, hash: 'sha256:4185b91fb352d3b2bca0946ffd6b53f4ad48832bb01e1a05191813b6cd24c28c'}
+  - {seq: 11, filename: KR4b0069_011-CHANT.yaml, hash: 'sha256:b6b1581b232b955525617dedde0adc98c4140788661a71e6d76a2c67f0e22a23'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4b0069_001-CHANT.markers.yaml, hash: 'sha256:e29842ff52a190f045b0ff05676013533e7862f6326a8fec14c19921bcf19a18'}
+  - {seq: 2, role: markers, filename: assets/KR4b0069_002-CHANT.markers.yaml, hash: 'sha256:a1caa8f075b60676f1b37dd36cc7ea9c635e8fe46c7df5bda464bffee46d92b1'}
+  - {seq: 3, role: markers, filename: assets/KR4b0069_003-CHANT.markers.yaml, hash: 'sha256:a2060b936112a5387125ec06b79a50a83da1cc9c3bbd47128055edccda782241'}
+  - {seq: 4, role: markers, filename: assets/KR4b0069_004-CHANT.markers.yaml, hash: 'sha256:c8ec9ac794421c69d2f6346b0cf049e61c81fd9298bf64a249397b585885d533'}
+  - {seq: 5, role: markers, filename: assets/KR4b0069_005-CHANT.markers.yaml, hash: 'sha256:3a0c0fd9fcbf090c833b7c32fcb4479418a76ca5d44d3a72420d581649ce4e2a'}
+  - {seq: 6, role: markers, filename: assets/KR4b0069_006-CHANT.markers.yaml, hash: 'sha256:fe06c19081c0fb9c7f724a0d48bd14590f5aac30d9f07e22b50bcd55ea29c117'}
+  - {seq: 7, role: markers, filename: assets/KR4b0069_007-CHANT.markers.yaml, hash: 'sha256:5712fe4e875acbfe5adbbff93a70a633b8e51b1b2454048f5c6570f654b90573'}
+  - {seq: 8, role: markers, filename: assets/KR4b0069_008-CHANT.markers.yaml, hash: 'sha256:9bfc07b45e09062b6a0eaf5d9e06b61edddc6edd6f7c2feb9b9904113e36d4a6'}
+  - {seq: 9, role: markers, filename: assets/KR4b0069_009-CHANT.markers.yaml, hash: 'sha256:74ce372b35baddfd6541081e03611397efa96345236de99bc864bfc0ccd57812'}
+  - {seq: 10, role: markers, filename: assets/KR4b0069_010-CHANT.markers.yaml, hash: 'sha256:9e7ea1243a142b1edd8afdda8b6ea942efdb057b675f44e8d79c8b122f013438'}
+  - {seq: 11, role: markers, filename: assets/KR4b0069_011-CHANT.markers.yaml, hash: 'sha256:6287fa589b824d298fa7348abf3b26a448e85b90acdeefca57358d286e122f0e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4b0069_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 3075
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4b0069_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 4537
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4b0069_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 2531
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4b0069_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 4583
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4b0069_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 3916
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4b0069_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 4983
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4b0069_CHANT_007-1a.1-h
+    span:
+    - body
+    - 0
+    - 5911
+  label: 卷七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR4b0069_CHANT_008-1a.1-h
+    span:
+    - body
+    - 0
+    - 2548
+  label: 卷八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR4b0069_CHANT_009-1a.1-h
+    span:
+    - body
+    - 0
+    - 7142
+  label: 卷九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR4b0069_CHANT_010-1a.1-h
+    span:
+    - body
+    - 0
+    - 1697
+  label: 卷十
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR4b0069_CHANT_011-1a.1-h
+    span:
+    - body
+    - 0
+    - 3723
+  label: 附錄
+  type: section
+  level: 1
+hash: sha256:9c54cba5005edf8493fab14f6c89961bac67e3fd9cf6bfd864f5d75ccef4ded0
